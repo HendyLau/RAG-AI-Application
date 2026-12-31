@@ -23,6 +23,16 @@
 ![alt text](image-10.png)
 
 
+
+
+# VIDEO
+
+## Demo Video
+
+[![Demo MedDoc AI](https://img.youtube.com/vi/vF3jJhrV39U/maxresdefault.jpg)](https://www.youtube.com/watch?v=vF3jJhrV39U)
+
+
+
 # ===============================================================================================================
 
 # ENGLISH LANGUAGE
